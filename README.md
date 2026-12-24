@@ -4,7 +4,7 @@ An Audio Unit effect for macOS that moves pitch the way an unsteady tape transpo
 
 **Current version: 2.0 beta 1**, for Apple silicon Macs on macOS 15 or later.
 
-[Download it from Releases](../../releases). The release notes cover installation, every control and the known issues.
+[Download it from Releases](../../releases). Installation, every control and the known issues are below.
 
 This repository is for downloads and issue reports. The source code is not published, so the "Source code" archives that GitHub attaches to each release contain only this page.
 
